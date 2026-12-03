@@ -1,0 +1,34 @@
+{
+    "machines":[
+        {
+            "id": "M001",
+            "name": "Conveyor",
+            "readings": {
+                "temperature": 42.5,
+                "speed": 120,
+                "vibration": 0.3
+            },
+            "active": true
+        },
+        {
+             "id": "M002",
+            "name": "Hydraulic",
+            "readings": {
+                "temperature": 65.5,
+                "speed": 150,
+                "vibration": 0.8
+            },
+            "active": false
+        }
+
+
+    ]
+
+
+
+
+
+
+
+
+}
